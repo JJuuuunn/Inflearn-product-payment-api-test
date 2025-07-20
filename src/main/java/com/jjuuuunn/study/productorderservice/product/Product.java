@@ -1,7 +1,9 @@
 package com.jjuuuunn.study.productorderservice.product;
 
+import lombok.Getter;
 import org.springframework.util.Assert;
 
+@Getter
 class Product {
     private Long id;
     private String name;
@@ -21,7 +23,4 @@ class Product {
         this.id = id;
     }
 
-    public Long getId() {
-        return id;
-    }
 }
