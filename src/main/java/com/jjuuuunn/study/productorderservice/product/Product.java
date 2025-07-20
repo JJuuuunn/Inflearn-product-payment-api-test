@@ -1,10 +1,20 @@
 package com.jjuuuunn.study.productorderservice.product;
 
+import jakarta.persistence.Entity;
+import jakarta.persistence.GeneratedValue;
+import jakarta.persistence.Id;
+import jakarta.persistence.Table;
 import lombok.Getter;
+import lombok.NoArgsConstructor;
 import org.springframework.util.Assert;
 
+@Entity
+@Table(name = "products")
 @Getter
+@NoArgsConstructor(access = lombok.AccessLevel.PROTECTED)
 class Product {
+    @Id
+    @GeneratedValue(strategy = jakarta.persistence.GenerationType.IDENTITY)
     private Long id;
     private String name;
     private int price;
@@ -18,9 +28,4 @@ class Product {
         this.price = price;
         this.discountPolicy = discountPolicy;
     }
-
-    public void assignId(Long id) {
-        this.id = id;
-    }
-
 }

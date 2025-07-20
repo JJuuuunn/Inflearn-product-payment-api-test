@@ -15,9 +15,9 @@ public class ProductApiTest extends ApiTest {
 
     @Test
     void 상품_등록() {
-        final AddProduceRequest request = 상품등록요청_생성();
+        final var request = 상품등록요청_생성();
 
-        final ExtractableResponse<Response> response = 상품등록요청(request);
+        final var response = 상품등록요청(request);
 
         assertThat(response.statusCode()).isEqualTo(HttpStatus.CREATED.value());
     }
