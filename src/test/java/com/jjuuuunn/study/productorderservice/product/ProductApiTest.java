@@ -26,16 +26,12 @@ public class ProductApiTest extends ApiTest {
         final long productId = 1L;
 
 
-        final ExtractableResponse<Response> response = RestAssured.given().log().all()
-                .pathParam("productId", productId)
-                .when()
-                .get("/products/{productId}")
-                .then()
-                .log().all()
-                .extract();
+        final var response = ProductSteps.상품수정요청(productId);
 
         assertThat(response.statusCode()).isEqualTo(HttpStatus.OK.value());
         assertThat(response.jsonPath().getString("name")).isEqualTo("상품명");
     }
+
+
 
 }

@@ -22,4 +22,14 @@ public class ProductSteps {
         final DiscountPolicy discountPolicy = DiscountPolicy.NONE;
         return new AddProductRequest(name, price, discountPolicy);
     }
+
+    public static ExtractableResponse<Response> 상품수정요청(long productId) {
+        return RestAssured.given().log().all()
+                .pathParam("productId", productId)
+                .when()
+                .get("/products/{productId}")
+                .then()
+                .log().all()
+                .extract();
+    }
 }
