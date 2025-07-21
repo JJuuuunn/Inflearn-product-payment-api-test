@@ -23,7 +23,7 @@ public class ProductSteps {
         return new AddProductRequest(name, price, discountPolicy);
     }
 
-    public static ExtractableResponse<Response> 상품수정요청(long productId) {
+    public static ExtractableResponse<Response> 상품수정요청_생성(long productId) {
         return RestAssured.given().log().all()
                 .pathParam("productId", productId)
                 .when()
@@ -31,5 +31,25 @@ public class ProductSteps {
                 .then()
                 .log().all()
                 .extract();
+    }
+
+    public static UpdateProductRequest 상품수정요청_생성() {
+        return new UpdateProductRequest(
+                "수정된 상품명",
+                2000,
+                DiscountPolicy.NONE
+        );
+    }
+
+    public static ExtractableResponse<Response> 상품수정요청() {
+        final ExtractableResponse<Response> response = RestAssured.given().log().all()
+                .contentType("application/json")
+                .body(상품수정요청_생성())
+                .when()
+                .patch("/products/{productId}", 1L)
+                .then()
+                .log().all()
+                .extract();
+        return response;
     }
 }
