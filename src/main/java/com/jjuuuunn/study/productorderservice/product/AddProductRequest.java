@@ -1,8 +1,6 @@
 package com.jjuuuunn.study.productorderservice.product;
 
-import org.springframework.util.Assert;
-
-record AddProduceRequest (
+record AddProductRequest(
         String name,
         int price,
         DiscountPolicy discountPolicy

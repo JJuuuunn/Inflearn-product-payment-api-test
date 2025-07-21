@@ -1,20 +1,15 @@
 package com.jjuuuunn.study.productorderservice.product;
 
 import com.jjuuuunn.study.productorderservice.ApiTest;
-import io.restassured.RestAssured;
-import io.restassured.response.ExtractableResponse;
-import io.restassured.response.Response;
 import org.junit.jupiter.api.Test;
-import org.springframework.boot.test.context.SpringBootTest;
 import org.springframework.http.HttpStatus;
-import org.springframework.http.MediaType;
 
 import static org.assertj.core.api.AssertionsForClassTypes.assertThat;
 
 public class ProductApiTest extends ApiTest {
 
     @Test
-    void 상품_등록() {
+    void 상품등록() {
         final var request = ProductSteps.상품등록요청_생성();
 
         final var response = ProductSteps.상품등록요청(request);
