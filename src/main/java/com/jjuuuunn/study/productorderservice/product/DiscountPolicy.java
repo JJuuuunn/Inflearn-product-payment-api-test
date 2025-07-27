@@ -1,5 +1,5 @@
 package com.jjuuuunn.study.productorderservice.product;
 
-enum DiscountPolicy {
+public enum DiscountPolicy {
     NONE
 }

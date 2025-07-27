@@ -32,7 +32,7 @@ public class ProductApiTest extends ApiTest {
         final var response = ProductSteps.상품수정요청_생성(productId);
 
         assertThat(response.statusCode()).isEqualTo(HttpStatus.OK.value());
-        assertThat(response.jsonPath().getString("name")).isEqualTo("상품명");
+        assertThat(response.jsonPath().getString("name")).isEqualTo("수정된 상품명");
     }
 
     @Test

@@ -12,7 +12,7 @@ import org.springframework.util.Assert;
 @Table(name = "products")
 @Getter
 @NoArgsConstructor(access = lombok.AccessLevel.PROTECTED)
-class Product {
+public class Product {
     @Id
     @GeneratedValue(strategy = jakarta.persistence.GenerationType.IDENTITY)
     private Long id;
