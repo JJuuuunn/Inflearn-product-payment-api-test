@@ -3,14 +3,12 @@ package com.jjuuuunn.study.productorderservice.payment;
 import com.jjuuuunn.study.productorderservice.ApiTest;
 import com.jjuuuunn.study.productorderservice.order.OrderSteps;
 import com.jjuuuunn.study.productorderservice.product.ProductSteps;
-import io.restassured.response.ExtractableResponse;
-import io.restassured.response.Response;
 import org.junit.jupiter.api.Test;
 import org.springframework.http.HttpStatus;
 
 import static org.assertj.core.api.Assertions.assertThat;
 
-public class PaymentServiceTest extends ApiTest {
+public class PaymenAPITest extends ApiTest {
 
     @Test
     void 상품주문() {
