@@ -25,7 +25,7 @@ public class ProductService {
 
         productPort.save(product);
 
-        return ResponseEntity.status(HttpStatus.CREATED).build();
+        return ResponseEntity.status(HttpStatus.OK).build();
     }
 
     @GetMapping("/{productId}")
