@@ -1,7 +1,8 @@
 package com.jjuuuunn.study.productorderservice.order;
 
 import com.jjuuuunn.study.productorderservice.ApiTest;
-import com.jjuuuunn.study.productorderservice.product.ProductService;
+import com.jjuuuunn.study.productorderservice.order.application.service.OrderService;
+import com.jjuuuunn.study.productorderservice.product.application.service.ProductService;
 import com.jjuuuunn.study.productorderservice.product.ProductSteps;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;

@@ -1,6 +1,10 @@
 package com.jjuuuunn.study.productorderservice.product;
 
 
+import com.jjuuuunn.study.productorderservice.product.application.port.ProductPort;
+import com.jjuuuunn.study.productorderservice.product.application.service.GetProductResponse;
+import com.jjuuuunn.study.productorderservice.product.application.service.ProductService;
+import com.jjuuuunn.study.productorderservice.product.application.service.UpdateProductRequest;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;

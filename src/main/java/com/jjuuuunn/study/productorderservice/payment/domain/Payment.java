@@ -1,6 +1,6 @@
-package com.jjuuuunn.study.productorderservice.payment;
+package com.jjuuuunn.study.productorderservice.payment.domain;
 
-import com.jjuuuunn.study.productorderservice.order.Order;
+import com.jjuuuunn.study.productorderservice.order.domain.Order;
 import jakarta.persistence.*;
 import lombok.AccessLevel;
 import lombok.Getter;

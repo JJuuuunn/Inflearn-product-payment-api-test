@@ -1,11 +1,11 @@
 package com.jjuuuunn.study.productorderservice.order;
 
-import com.jjuuuunn.study.productorderservice.product.DiscountPolicy;
-import com.jjuuuunn.study.productorderservice.product.Product;
+import com.jjuuuunn.study.productorderservice.order.domain.Order;
+import com.jjuuuunn.study.productorderservice.product.domain.DiscountPolicy;
+import com.jjuuuunn.study.productorderservice.product.domain.Product;
 import org.junit.jupiter.api.Test;
 
 import static org.assertj.core.api.Assertions.assertThat;
-import static org.junit.jupiter.api.Assertions.*;
 
 class OrderTest {
 

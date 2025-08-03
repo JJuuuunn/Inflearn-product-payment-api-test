@@ -1,4 +1,4 @@
-package com.jjuuuunn.study.productorderservice.payment;
+package com.jjuuuunn.study.productorderservice.payment.adapter;
 
 import org.springframework.stereotype.Component;
 

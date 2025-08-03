@@ -1,5 +1,6 @@
 package com.jjuuuunn.study.productorderservice.order;
 
+import com.jjuuuunn.study.productorderservice.order.application.service.CreateOrderRequest;
 import io.restassured.RestAssured;
 import io.restassured.response.ExtractableResponse;
 import io.restassured.response.Response;

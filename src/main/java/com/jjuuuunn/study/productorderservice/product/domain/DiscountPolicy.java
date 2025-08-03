@@ -1,4 +1,4 @@
-package com.jjuuuunn.study.productorderservice.product;
+package com.jjuuuunn.study.productorderservice.product.domain;
 
 public enum DiscountPolicy {
     NONE {

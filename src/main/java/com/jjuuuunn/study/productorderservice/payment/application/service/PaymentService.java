@@ -1,6 +1,8 @@
-package com.jjuuuunn.study.productorderservice.payment;
+package com.jjuuuunn.study.productorderservice.payment.application.service;
 
-import com.jjuuuunn.study.productorderservice.order.Order;
+import com.jjuuuunn.study.productorderservice.order.domain.Order;
+import com.jjuuuunn.study.productorderservice.payment.PaymentPort;
+import com.jjuuuunn.study.productorderservice.payment.domain.Payment;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.transaction.annotation.Transactional;

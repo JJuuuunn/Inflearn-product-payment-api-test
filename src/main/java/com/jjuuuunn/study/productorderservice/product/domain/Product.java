@@ -1,4 +1,4 @@
-package com.jjuuuunn.study.productorderservice.product;
+package com.jjuuuunn.study.productorderservice.product.domain;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;

@@ -1,4 +1,4 @@
-package com.jjuuuunn.study.productorderservice.order;
+package com.jjuuuunn.study.productorderservice.order.application.service;
 
 import org.springframework.util.Assert;
 

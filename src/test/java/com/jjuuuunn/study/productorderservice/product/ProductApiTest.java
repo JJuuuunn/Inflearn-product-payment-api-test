@@ -1,6 +1,7 @@
 package com.jjuuuunn.study.productorderservice.product;
 
 import com.jjuuuunn.study.productorderservice.ApiTest;
+import com.jjuuuunn.study.productorderservice.product.adapter.ProductRepository;
 import io.restassured.response.ExtractableResponse;
 import io.restassured.response.Response;
 import org.junit.jupiter.api.Test;

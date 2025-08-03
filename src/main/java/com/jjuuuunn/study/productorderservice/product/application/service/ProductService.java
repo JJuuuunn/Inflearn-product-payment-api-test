@@ -1,5 +1,7 @@
-package com.jjuuuunn.study.productorderservice.product;
+package com.jjuuuunn.study.productorderservice.product.application.service;
 
+import com.jjuuuunn.study.productorderservice.product.domain.Product;
+import com.jjuuuunn.study.productorderservice.product.ProductPort;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.transaction.annotation.Transactional;

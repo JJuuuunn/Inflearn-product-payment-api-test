@@ -1,5 +1,7 @@
-package com.jjuuuunn.study.productorderservice.product;
+package com.jjuuuunn.study.productorderservice.product.adapter;
 
+import com.jjuuuunn.study.productorderservice.product.domain.Product;
+import com.jjuuuunn.study.productorderservice.product.ProductPort;
 import org.springframework.stereotype.Component;
 
 @Component

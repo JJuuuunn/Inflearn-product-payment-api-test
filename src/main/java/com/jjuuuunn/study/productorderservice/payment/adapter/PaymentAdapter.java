@@ -1,9 +1,9 @@
-package com.jjuuuunn.study.productorderservice.payment;
+package com.jjuuuunn.study.productorderservice.payment.adapter;
 
-import com.jjuuuunn.study.productorderservice.order.Order;
-import com.jjuuuunn.study.productorderservice.order.OrderRepository;
-import com.jjuuuunn.study.productorderservice.product.DiscountPolicy;
-import com.jjuuuunn.study.productorderservice.product.Product;
+import com.jjuuuunn.study.productorderservice.order.domain.Order;
+import com.jjuuuunn.study.productorderservice.order.adapter.OrderRepository;
+import com.jjuuuunn.study.productorderservice.payment.Payment;
+import com.jjuuuunn.study.productorderservice.payment.PaymentPort;
 import org.springframework.stereotype.Component;
 
 @Component

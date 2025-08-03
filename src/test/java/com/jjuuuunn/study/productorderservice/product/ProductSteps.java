@@ -1,5 +1,8 @@
 package com.jjuuuunn.study.productorderservice.product;
 
+import com.jjuuuunn.study.productorderservice.product.application.service.AddProductRequest;
+import com.jjuuuunn.study.productorderservice.product.application.service.UpdateProductRequest;
+import com.jjuuuunn.study.productorderservice.product.domain.DiscountPolicy;
 import io.restassured.RestAssured;
 import io.restassured.response.ExtractableResponse;
 import io.restassured.response.Response;

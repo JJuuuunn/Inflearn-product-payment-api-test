@@ -1,6 +1,6 @@
-package com.jjuuuunn.study.productorderservice.order;
+package com.jjuuuunn.study.productorderservice.order.domain;
 
-import com.jjuuuunn.study.productorderservice.product.Product;
+import com.jjuuuunn.study.productorderservice.product.domain.Product;
 import jakarta.persistence.*;
 import lombok.AccessLevel;
 import lombok.Getter;
