@@ -3,7 +3,9 @@ package com.jjuuuunn.study.productorderservice.payment;
 import com.jjuuuunn.study.productorderservice.order.Order;
 import com.jjuuuunn.study.productorderservice.product.DiscountPolicy;
 import com.jjuuuunn.study.productorderservice.product.Product;
+import org.springframework.stereotype.Component;
 
+@Component
 class PaymentAdapter implements PaymentPort {
     private final PaymentGateway paymentGateway;
     private final PaymentRepository paymentRepository;

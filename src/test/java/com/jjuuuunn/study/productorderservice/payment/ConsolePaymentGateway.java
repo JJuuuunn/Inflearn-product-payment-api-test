@@ -1,5 +1,8 @@
 package com.jjuuuunn.study.productorderservice.payment;
 
+import org.springframework.stereotype.Component;
+
+@Component
 class ConsolePaymentGateway implements PaymentGateway {
     @Override
     public void excute(int price, String cardNumber) {

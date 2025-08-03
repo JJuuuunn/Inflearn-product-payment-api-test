@@ -1,7 +1,9 @@
 package com.jjuuuunn.study.productorderservice.payment;
 
 import com.jjuuuunn.study.productorderservice.order.Order;
+import org.springframework.stereotype.Component;
 
+@Component
 class PaymentService {
 
     private final PaymentPort paymentPort;
